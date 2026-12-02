@@ -13,7 +13,7 @@ Exekit Wiki provides structured documentation on offensive security, penetration
 
 ## Documentation & Contributions
 
-Security researchers, penetration testers, and developers are welcome to improve existing technical materials, submit corrections, publish research findings, and contribute new documentation through the project's public repositories.
+Contributions are welcome: improve existing pages, submit corrections, publish research findings, or add new documentation through the project's public repositories.
 
 ## Scope & Ethics
 
