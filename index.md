@@ -7,9 +7,9 @@ Exekit Wiki provides structured documentation on offensive security, penetration
 
 ## Philosophy
 
-- **Explore** — understand the architecture, protocols, and security mechanisms behind modern systems.
-- **Exchange** — share technical knowledge, encourage collaboration, and improve documentation through constructive review.
-- **Execute** — translate technical understanding into reproducible methodologies, practical security assessments, and laboratory research.
+- **Explore** — learn how the system works first: the protocol, the architecture, the trust boundaries. A technique without its mechanics is just a command.
+- **Exchange** — knowledge gets sharper when others check it. Every page is open to review, corrections, and discussion.
+- **Execute** — understanding should lead to results: a working methodology for authorized testing and concrete steps for defense.
 
 ## Documentation & Contributions
 
@@ -17,6 +17,6 @@ Security researchers, penetration testers, and developers are welcome to improve
 
 ## Scope & Ethics
 
-The techniques, methodologies, and technical materials documented in this wiki are intended for authorized security assessments, vulnerability research, defensive engineering, and educational purposes.
+All methodologies and techniques documented in this wiki are intended strictly for authorized penetration testing, defense, and research.
 
-All security testing must be conducted within an explicitly authorized scope.
+Never test systems without explicit permission.
