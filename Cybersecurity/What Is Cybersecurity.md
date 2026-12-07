@@ -1,6 +1,5 @@
 ---
 title: What Is Cybersecurity?
-description: Foundational cybersecurity concepts including risk, threat, vulnerability, exploit, attack surface, and attack vector.
 ---
 
 _“Security is not only about understanding technology and code, but also about understanding your own mindset and that of your adversary.”_
