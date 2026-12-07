@@ -1,3 +1,8 @@
+---
+title: What Is Cybersecurity?
+description: Foundational cybersecurity concepts including risk, threat, vulnerability, exploit, attack surface, and attack vector.
+---
+
 _“Security is not only about understanding technology and code, but also about understanding your own mindset and that of your adversary.”_
 
 The term _cybersecurity_ largely originated in the military domain. _Information security_ is broader: in addition to protecting digital systems, it encompasses the protection of physical media and information storage facilities, such as servers or safes.
