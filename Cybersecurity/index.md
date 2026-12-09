@@ -1,5 +1,5 @@
 ---
-title: What Is Cybersecurity?
+title: Cybersecurity
 ---
 
 _“Security is not only about understanding technology and code, but also about understanding your own mindset and that of your adversary.”_
